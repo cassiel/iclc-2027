@@ -5,5 +5,5 @@
 
  :builds {:app {:target    :node-script
                 :output-to "target/app.js"
-                :main      net.cassiel.algo-2025.core/main
+                :main      net.cassiel.iclc-2027.core/main
                 :devtools  {:autoload true}}}}
